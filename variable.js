@@ -11,3 +11,23 @@ console.log(age)
 console.log(city)
 
 console.log(name + ' i s' +age )
+
+var Age;
+let weight;
+const numberoffingers = 20
+
+
+var animal = "giraffe";
+console.log(animal);
+
+animal = "elephant";
+console.log(animal);
+
+let spaceship = "falcon";
+console.log(spaceship);
+
+spaceship = "Starship";
+console.log(spaceship)
+
+const favoritePlanet = "Earth";
+console.log(favoritePlanet)
